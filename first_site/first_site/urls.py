@@ -20,11 +20,8 @@ from . import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-]
-
-urlpatterns = [
-    path('admin/', admin.site.urls),
     path('home/', views.home, name="home"),
     path('employee_info/', views.employee_info, name="employee_info"),
-    path('employee_id/<int:employee_id>', views.employee_id, name='employee_id')
+    path('employee_id/<int:employee_id>', views.employee_id, name='employee_id'),
+    path('all_employees/', views.all_employees, name='all_employees')
 ]
